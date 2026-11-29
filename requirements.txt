@@ -1,13 +1,13 @@
 # Core data & ML
 pandas>=3.1.1,<4.0
-numpy==2.4.6  # pinned to the lockfile version; numpy 2.5+ needs Python 3.12 and a range floor at the newest 3.11-compatible release crashes Dependabot's updater
+numpy>=2.4.6,<3.0  # widened from <2.0 to support Python 3.14 (numpy 2.x has wheels; 1.x doesn't)
 scikit-learn>=1.9.1,<2.0
 opencv-python>=5.1.0.95  # cv2 — image processing used by api/src
 python-dotenv>=1.2.4  # dotenv
 requests>=2.34.2
 prometheus-fastapi-instrumentator>=8.1,<9.0  # /metrics instrumentation in api/main.py; 8.1+ required for fastapi>=0.116 router handling
 joblib>=1.6.0,<2.0
-scipy==1.17.1  # pinned to the lockfile version (scipy 1.18+ needs Python 3.12)
+scipy>=1.17.1,<2.0
 
 # Pydantic settings
 pydantic>=2.13.5,<3.0
@@ -20,7 +20,7 @@ rapidfuzz>=3.14.6,<4.0
 nltk>=3.10.4,<4.0
 
 # Network analysis
-networkx==3.6.1  # pinned to the lockfile version (networkx 3.7+ needs Python 3.12)
+networkx>=3.6.1,<4.0
 
 # Plotting / visualisation
 matplotlib>=3.11.2,<4.0
