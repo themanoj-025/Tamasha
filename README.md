@@ -1,7 +1,7 @@
 # Tamasha
 
 [![CI](https://github.com/themanoj-025/Tamasha/actions/workflows/ci.yml/badge.svg)](https://github.com/themanoj-025/Tamasha/actions)
-[![Python 3.11](https://img.shields.io/badge/python-3.11-blue.svg)](https://www.python.org/)
+[![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.141+-009688.svg)](https://fastapi.tiangolo.com)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.40+-FF4B4B.svg)](https://streamlit.io)
 [![Tests](https://img.shields.io/badge/tests-180%20collected-success.svg)](tests/)
@@ -184,7 +184,7 @@ Tamasha/
 
 ### Prerequisites
 
-- Python 3.11+
+- Python 3.12+
 - Git
 
 ### Installation
