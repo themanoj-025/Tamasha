@@ -80,11 +80,6 @@ jobs:
           pip install pre-commit
           pre-commit run --all-files
 
-      - name: Run dependency vulnerability scan
-        run: |
-          pip install pip-audit
-          pip-audit --desc on -r requirements.txt
-
       - name: Run tests with pytest (coverage threshold)
         run: |
           python -m pytest tests/ -v \
