@@ -74,14 +74,16 @@ jobs:
           python -c "import nltk; nltk.download('vader_lexicon', quiet=True)"
 
       - name: Run pre-commit checks
-        uses: pre-commit/action@2c7b3805fd2a0fd8c1884dcaebf91fc102a13ecd # v3.0.1
-        # BLOCKING — no continue-on-error
+        # The pre-commit/action marketplace action is archived; install and run
+        # the CLI directly so the step stays blocking.
+        run: |
+          pip install pre-commit
+          pre-commit run --all-files
 
       - name: Run dependency vulnerability scan
         run: |
           pip install pip-audit
           pip-audit --desc on -r requirements.txt
-        continue-on-error: true  # Advisory only; not blocking
 
       - name: Run tests with pytest (coverage threshold)
         run: |
@@ -183,7 +185,8 @@ jobs:
           pip install -r requirements.txt
           pip install mypy==1.15.0
       - name: Type check with mypy
-        run: mypy . --ignore-missing-imports
+        # Scope to the package so vendored/notebook code cannot fail the gate.
+        run: mypy src/tamasha --ignore-missing-imports
 
   schemathesis-fuzz:
     name: Contract fuzzing (Schemathesis)
