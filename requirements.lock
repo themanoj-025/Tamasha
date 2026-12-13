@@ -72,7 +72,7 @@ httpcore==0.17.3
     # via httpx
 httpx==0.24.0
     # via -r requirements.txt
-hypothesis==6.170.17
+hypothesis==6.173.2
     # via -r requirements.txt
 identify==2.6.20
     # via pre-commit
@@ -123,13 +123,13 @@ narwhals==2.26.0
     #   altair
     #   plotly
     #   scikit-learn
-networkx==3.6.1
+networkx==3.7
     # via -r requirements.txt
 nltk==3.10.4
     # via -r requirements.txt
 nodeenv==1.11.0
     # via pre-commit
-numpy==2.4.6
+numpy==2.5.5
     # via
     #   -r requirements.txt
     #   contourpy
@@ -142,7 +142,7 @@ numpy==2.4.6
     #   streamlit
 opencv-python==5.1.0.95
     # via -r requirements.txt
-opentelemetry-api==1.45.2
+opentelemetry-api==1.46.1
     # via
     #   -r requirements.txt
     #   fastapi
@@ -152,36 +152,36 @@ opentelemetry-api==1.45.2
     #   opentelemetry-instrumentation-fastapi
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
-opentelemetry-exporter-otlp-common==0.66b2
+opentelemetry-exporter-otlp-common==0.67b1
     # via opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-exporter-otlp-proto-common==1.45.2
+opentelemetry-exporter-otlp-proto-common==1.46.1
     # via opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-exporter-otlp-proto-grpc==1.45.2
+opentelemetry-exporter-otlp-proto-grpc==1.46.1
     # via -r requirements.txt
-opentelemetry-instrumentation==0.66b2
+opentelemetry-instrumentation==0.67b1
     # via
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
-opentelemetry-instrumentation-asgi==0.66b2
+opentelemetry-instrumentation-asgi==0.67b1
     # via opentelemetry-instrumentation-fastapi
-opentelemetry-instrumentation-fastapi==0.66b2
+opentelemetry-instrumentation-fastapi==0.67b1
     # via -r requirements.txt
-opentelemetry-proto==1.45.2
+opentelemetry-proto==1.46.1
     # via
     #   opentelemetry-exporter-otlp-proto-common
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-sdk==1.45.2
+opentelemetry-sdk==1.46.1
     # via
     #   -r requirements.txt
     #   opentelemetry-exporter-otlp-common
     #   opentelemetry-exporter-otlp-proto-grpc
-opentelemetry-semantic-conventions==0.66b2
+opentelemetry-semantic-conventions==0.67b1
     # via
     #   opentelemetry-instrumentation
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
     #   opentelemetry-sdk
-opentelemetry-util-http==0.66b2
+opentelemetry-util-http==0.67b1
     # via
     #   opentelemetry-instrumentation-asgi
     #   opentelemetry-instrumentation-fastapi
@@ -196,7 +196,7 @@ packaging==26.3
     #   plotly
     #   pytest
     #   streamlit
-pandas==3.1.1
+pandas==3.1.2
     # via
     #   -r requirements.txt
     #   streamlit
@@ -212,7 +212,7 @@ platformdirs==4.12.0
     #   black
     #   choreographer
     #   virtualenv
-plotly==7.1.0
+plotly==7.2.0
     # via -r requirements.txt
 pluggy==1.6.0
     # via pytest
@@ -236,7 +236,7 @@ pydantic==2.13.5
     #   pydantic-settings
 pydantic-core==2.46.5
     # via pydantic
-pydantic-settings==2.16.3
+pydantic-settings==2.16.4
     # via -r requirements.txt
 pydeck==0.9.3
     # via streamlit
@@ -266,7 +266,7 @@ pytokens==0.4.1
     # via black
 pyyaml==6.0.3
     # via pre-commit
-rapidfuzz==3.14.6
+rapidfuzz==3.14.7
     # via -r requirements.txt
 referencing==0.37.0
     # via
@@ -286,7 +286,7 @@ ruff==0.17.6
     # via -r requirements.txt
 scikit-learn==1.9.1
     # via -r requirements.txt
-scipy==1.17.1
+scipy==1.18.1
     # via
     #   -r requirements.txt
     #   scikit-learn
@@ -307,7 +307,7 @@ starlette==1.7.0
     #   fastapi
     #   prometheus-fastapi-instrumentator
     #   streamlit
-streamlit==1.67.0
+streamlit==1.68.0
     # via
     #   -r requirements.txt
     #   streamlit-option-menu
