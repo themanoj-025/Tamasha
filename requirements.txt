@@ -5,7 +5,7 @@ scikit-learn>=1.9.1,<2.0
 opencv-python>=5.1.0.95  # cv2 — image processing used by api/src
 python-dotenv>=1.2.4  # dotenv
 requests>=2.34.2
-prometheus-fastapi-instrumentator>=8.1,<9.0  # /metrics instrumentation in api/main.py; 8.1+ required for fastapi>=0.116 router handling
+prometheus-fastapi-instrumentator>=8.1.1,<9.0  # /metrics instrumentation in api/main.py; 8.1+ required for fastapi>=0.116 router handling
 joblib>=1.6.0,<2.0
 scipy>=1.18.1,<2.0
 
