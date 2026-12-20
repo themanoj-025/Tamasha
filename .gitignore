@@ -250,3 +250,6 @@ secrets.json
 .ruff_cache/
 .pyre/
 .hypothesis/
+
+# Security: additional credential, key & token exclusions
+token.json
