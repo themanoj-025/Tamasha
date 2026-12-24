@@ -1,5 +1,12 @@
 # Tamasha
 
+<p align="center">
+  <a href="./brag-output/brag-readme.mp4">
+    <img src="./brag-output/teaser.gif" alt="Tamasha launch video preview" width="100%" />
+  </a>
+</p>
+
+
 [![CI](https://github.com/themanoj-025/Tamasha/actions/workflows/ci.yml/badge.svg)](https://github.com/themanoj-025/Tamasha/actions)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.141+-009688.svg)](https://fastapi.tiangolo.com)
