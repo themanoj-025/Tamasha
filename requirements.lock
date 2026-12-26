@@ -72,7 +72,7 @@ httpcore==1.0.9
     # via httpx
 httpx==0.29.0
     # via -r requirements.txt
-hypothesis==6.177.0
+hypothesis==6.177.3
     # via -r requirements.txt
 identify==2.6.20
     # via pre-commit
