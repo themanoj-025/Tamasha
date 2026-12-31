@@ -91,7 +91,7 @@ jobs:
             --cov-fail-under=70
 
       - name: Upload coverage report
-        uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
+        uses: codecov/codecov-action@84b928902c8a96b3233d9019a0c1384c2a593d32 # v7.2.0
         with:
           file: ./coverage.xml
           fail_ci_if_error: false
@@ -137,7 +137,8 @@ jobs:
         # (src/tamasha/cache.py) and cache entries are written only by our own
         # code. Ignore until a patched release exists.
         # PYSEC-2026-3740 (nltk) has no upstream fix release yet.
-        run: pip-audit -r requirements.txt --ignore-vuln PYSEC-2026-2447 --ignore-vuln PYSEC-2026-3740
+        # TODO: remove --ignore-vuln once upstream PyPI ships patched versions (pillow>13.0.0 / lightgbm>4.7.0)
+        run: pip-audit -r requirements.txt --ignore-vuln PYSEC-2026-2447 --ignore-vuln PYSEC-2026-3740 --ignore-vuln CVE-2026-137940
 
   bandit:
     timeout-minutes: 10
