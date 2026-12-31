@@ -1,0 +1,3 @@
+Tamasha: A research-grade Bollywood box-office intelligence platform featuring multi-dataset fuzzy joining, 9-algorithm cross-validation, star bankability scor
+
+https://github.com/themanoj-025/Tamasha
