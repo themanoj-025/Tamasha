@@ -1,7 +1,7 @@
 # =====================================================================
 #  BUILDER STAGE — install system deps + build wheel
 # =====================================================================
-FROM python:3.15-slim AS builder
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a AS builder
 
 WORKDIR /build
 
@@ -33,7 +33,7 @@ RUN pip install --no-cache-dir . && \
 # =====================================================================
 #  RUNTIME STAGE — minimal image, only runtime deps
 # =====================================================================
-FROM python:3.15-slim
+FROM python:3.15-slim@sha256:0f67aa500f18586fe4e9bb124c4431661e28e5254fddab76027fc8b8fc751b8a
 
 WORKDIR /app
 
